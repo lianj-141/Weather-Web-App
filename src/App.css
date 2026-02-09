@@ -1,0 +1,106 @@
+.weather-app {
+  margin: 0 auto;
+  max-width: 1100px;
+  padding: 24px 16px 40px;
+}
+
+h1 {
+  margin: 0 0 18px;
+  font-size: 2rem;
+}
+
+.search-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.search-form input {
+  flex: 1 1 260px;
+  border: 1px solid #bcc4d8;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 1rem;
+}
+
+.search-form button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  background: #1b4dc1;
+  color: #fff;
+  font-weight: 600;
+}
+
+.search-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.error {
+  margin: 0 0 16px;
+  color: #b10000;
+  font-weight: 600;
+}
+
+.card {
+  border: 1px solid #dce1ef;
+  border-radius: 12px;
+  background: #fff;
+  padding: 16px;
+}
+
+.current-card {
+  margin-bottom: 16px;
+}
+
+.current-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 8px;
+}
+
+.current-grid p {
+  margin: 0;
+}
+
+.current-grid span {
+  font-weight: 600;
+}
+
+.timeline-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.hour-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+  max-height: 560px;
+  overflow: auto;
+}
+
+.hour-list li {
+  border: 1px solid #e4e9f6;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.hour-list li p {
+  margin: 2px 0;
+}
+
+.hour-time {
+  font-weight: 700;
+}
+
+.placeholder {
+  margin: 0;
+  color: #5f6983;
+}
